@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookClub – Interactive Reading Community</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <header>
+        <h1>📚 BookClub</h1>
+        <button id="modeToggle">🌙 Dark Mode</button>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to BookClub!</h2>
+        <p>Join reading communities, discuss books, track progress, and explore your next favorite story.</p>
+        <input type="text" id="searchInput" placeholder="🔍 Search for book clubs...">
+    </section>
+
+    <section class="filter-section">
+        <select id="genreFilter">
+            <option value="all">All Genres</option>
+            <option value="fantasy">Fantasy</option>
+            <option value="fiction">Fiction</option>
+            <option value="science">Science</option>
+            <option value="romance">Romance</option>
+        </select>
+    </section>
+
+    <section class="club-list" id="clubList">
+        <!-- Book clubs will load here dynamically -->
+    </section>
+
+    <footer>
+        <p>© 2025 BookClub — Made with ❤️ for Readers</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
